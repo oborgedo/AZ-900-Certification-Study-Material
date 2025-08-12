@@ -10,33 +10,32 @@ The goal is to keep all resources organized in one place, so that anyone followi
 
 ## Study Path & Resources
 
-### 1. Getting Started with Microsoft Azure – Microsoft Press
+### [1. Getting Started with Microsoft Azure – Microsoft Press](https://www.linkedin.com/learning-login/share?account=2288114&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fgetting-started-with-microsoft-azure-by-microsoft-press%3Ftrk%3Dshare_ent_url%26shareId%3DbSOW9PF%252FS6q%252BNaL6enRM0g%253D%253D)
 - **Author:** Jim Cheshire (author, trainer, and industry expert with 25+ years of experience at Microsoft)  
 - **Duration:** ~3 hours  
 - **Level:** Beginner – a soft introduction to cloud computing and Microsoft Azure, without heavy technical depth.  
-- **Link:** [Watch on LinkedIn Learning](https://www.linkedin.com/learning-login/share?account=2288114&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fgetting-started-with-microsoft-azure-by-microsoft-press%3Ftrk%3Dshare_ent_url%26shareId%3DbSOW9PF%252FS6q%252BNaL6enRM0g%253D%253D)  
+
 
 ---
 
-### 2. Microsoft Azure Fundamentals (AZ-900) Cert Prep – Microsoft Press
+### [2. Microsoft Azure Fundamentals (AZ-900) Cert Prep – Microsoft Press](https://www.linkedin.com/learning-login/share?account=2288114&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fmicrosoft-azure-fundamentals-az-900-cert-prep-by-microsoft-press%3Ftrk%3Dshare_ent_url%26shareId%3DDiisZztzTke3JUe2Jz%252BqLw%253D%253D)
 - **Author:** Jim Cheshire  
 - **Duration:** ~4 hours  
 - **Level:** Intermediate – covers Azure concepts in greater depth, with more technical focus aligned to the AZ-900 exam blueprint.  
-- **Link:** [Watch on LinkedIn Learning](https://www.linkedin.com/learning-login/share?account=2288114&forceAccount=false&redirect=https%3A%2F%2Fwww.linkedin.com%2Flearning%2Fgetting-started-with-microsoft-azure-by-microsoft-press%3Ftrk%3Dshare_ent_url%26shareId%3DTh0H6C11T4OCdUZJ74ezQw%253D%253D)  
+
 
 ---
 
-### 3. Microsoft Practice Assessment
+### [3. Microsoft Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/practice/assessment?assessment-type=practice&assessmentId=23&practice-assessment-type=certification)
 - **Purpose:** To get familiar with the question format and exam style.  
 - **Tip:** Take the practice test multiple times to track improvement and identify weak areas.  
-- **Link:** [AZ-900 Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/practice/assessment?assessment-type=practice&assessmentId=23&practice-assessment-type=certification)  
+ 
 
 ---
 
-### 4. Adam Marczak’s AZ-900 Cheat Sheets & YouTube Course
+### [4. Adam Marczak’s AZ-900 Course](https://marczak.io/az-900/)
 - **Cheat Sheets (merged):** [GitHub Link](https://github.com/andreea-popa22/AZ900-Study-CheatSheet/blob/master/AdamMarczakCheatSheets.md)  
 - **Full Playlist:** [YouTube Link](https://www.youtube.com/watch?v=NPEsD6n9A_I&list=PLGjZwEtPN7j-Q59JYso3L4_yoCjj2syrM&index=3)  
-- **Course Website:** [marczak.io/az-900](https://marczak.io/az-900/)  
 - **Notes:** These cheat sheets are excellent for last-minute revision.  
 
 ---
